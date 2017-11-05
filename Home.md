@@ -1,6 +1,6 @@
 MODELLAZIONE DI UN TAPPO DI COLLA
 Dopo aver creato un cilindro selezionare la facciata superiore, ridimensionandola in un'ellisse tramite il comando "scala"
-![](labmod17_ex1/img/tutorial/1.png )
+![](https://github.com/LucaAmoroso94/labmod17_ex1/blob/master/img/tutorial/1.png)
 
 Posizionare la faccia appena ridimensionata nella porzione sinistra del cilindro per estruderla
 ![](labmod17_ex1/img/tutorial/2.png )
